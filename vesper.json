@@ -1,12 +1,12 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Full-duplex LAN audio bridge for system audio and microphone",
   "homepage": "https://github.com/pmqueiroz/vesper",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/pmqueiroz/vesper/releases/download/v0.2.1/vesper-0.2.1-x86_64-pc-windows-msvc.zip",
-      "hash": "398249e8453b123181ed4adfb94c903a1d992e032665a99c75097ec2ce291c0b"
+      "url": "https://github.com/pmqueiroz/vesper/releases/download/v0.2.2/vesper-0.2.2-x86_64-pc-windows-msvc.zip",
+      "hash": "163374ba425507f578bd601bf5bc72b7982ae977c9c1e0e27254fbf55013ae5d"
     }
   },
   "bin": "vesper.exe",
